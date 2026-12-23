@@ -1,0 +1,6 @@
+{
+  "name": "REDDY ANNA RESTAURANT",
+  "description": "Luxury South & North Indian fine dining, real-time OTP authentication, live GPS doorstep delivery tracking, and table reservations with scannable QR passes in Jubilee Hills, Hyderabad.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
